@@ -1,0 +1,8 @@
+name = "upsell-offer"
+type = "checkout_post_purchase"
+uid = "8ff9cced-1b31-c305-3b10-526580549f5e6864bc1a"
+
+[build]
+  env_vars = [
+    { env_var = "SHOPIFY_APP_URL", as = "APP_URL" },
+  ]
